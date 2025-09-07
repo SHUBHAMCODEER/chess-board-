@@ -1,0 +1,28 @@
+.container{
+    align-content: center;
+}
+.white {
+        width: 80px;
+        height: 80px;
+        background-color: #dbc2ba;
+      }
+      .black {
+        width: 80px;
+        height: 80px;
+        background-color: #473f3f;
+      }
+      .container {
+        display: grid;
+        grid-template-columns: repeat( 8,80px); 
+        grid-template-rows: repeat(8,80px);
+        width: 640px;
+        height: 640px;
+        border: 20px solid #333;
+        gap: 0px;
+        border-radius: 5px;
+       
+      }
+      h1{
+        
+        text-align: center;
+      }
